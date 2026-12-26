@@ -5,3 +5,4 @@ scikit-image
 scipy
 pandas
 streamlit-image-coordinates
+pytesseract

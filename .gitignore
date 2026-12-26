@@ -6,5 +6,5 @@ __pycache__/
 *.crdownload
 *.zip
 *.7z
-thread-color/
+# thread-color/
 "@ | Set-Content .gitignore
